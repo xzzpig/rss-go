@@ -1,0 +1,9 @@
+{
+    "yaml.schemas": {
+        "config.schema.json": "config*.yaml",
+    },
+    "go.testTimeout": "120s",
+    "files.exclude": {
+        "**/.go": true,
+    }
+}
